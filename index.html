@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval' https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.3.5/; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data: blob:; connect-src 'self' https://script.google.com https://script.googleusercontent.com; worker-src 'self' blob:; base-uri 'none'; form-action 'self'; object-src 'none'">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>COORDINACIÓN</title>
+<link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/styles.css">
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.3.5/dist/index.global.js" integrity="sha384-t+qLIxS5zM/KF99/doWY+dxTsavdvgayaZt8A9ntLsUjEkiXzYl5M3Ij8zVFPL9j" crossorigin="anonymous"></script>
+<script src="assets/vendor/lucide.min.js"></script>
+<script type="module" src="assets/js/app.js"></script>
+</head>
+<body class="app">
+<aside id="lateral" class="lateral">
+  <div class="flex items-center gap-3 px-5 py-6">
+    <img data-logo src="assets/img/logo.svg" alt="" class="h-10 w-10 rounded-lg object-contain">
+    <div class="min-w-0"><p data-sistema class="truncate font-semibold tracking-wide">COORDINACIÓN</p><p class="text-xs opacity-75">Repositorio documental</p></div>
+  </div>
+  <nav id="menu" class="menu" aria-label="Principal"></nav>
+  <p id="version" class="mt-auto px-6 py-5 text-xs opacity-60"></p>
+</aside>
+<div id="velo" class="velo" hidden></div>
+<div class="principal">
+  <header class="superior">
+    <button type="button" id="abrir-menu" class="btn-icono lg:hidden" aria-label="Abrir menú" aria-expanded="false" aria-controls="lateral"><i data-lucide="menu" class="h-5 w-5"></i></button>
+    <h1 id="titulo" class="truncate text-lg font-semibold text-slate-900">Cargando…</h1>
+    <form id="busqueda-rapida" class="ml-auto hidden md:block" role="search">
+      <div class="con-icono"><i data-lucide="search" class="h-4 w-4"></i><input type="search" class="w-72" placeholder="Buscar documentos…" aria-label="Buscar documentos" maxlength="200"></div>
+    </form>
+    <details class="cuenta max-md:ml-auto">
+      <summary><span id="u-inicial" class="avatar"></span><span class="hidden text-left sm:block"><b id="u-nombre" class="block max-w-40 truncate text-sm font-medium text-slate-800"></b><small id="u-rol" class="block max-w-48 truncate text-xs text-slate-500"></small></span><i data-lucide="chevron-down" class="h-4 w-4"></i></summary>
+      <div class="cuenta-menu"><button type="button" id="clave"><i data-lucide="key-round" class="h-4 w-4"></i>Cambiar contraseña</button><button type="button" id="salir"><i data-lucide="log-out" class="h-4 w-4"></i>Cerrar sesión</button></div>
+    </details>
+  </header>
+  <main id="vista" class="vista" tabindex="-1"><noscript>Este sistema necesita JavaScript.</noscript></main>
+</div>
+</body>
+</html>
