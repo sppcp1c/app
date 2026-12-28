@@ -1,0 +1,29 @@
+<div class="mx-auto max-w-3xl">
+  <div id="c-exito" class="exito" role="status" hidden></div>
+  <form id="c-form" class="tarjeta p-6 sm:p-8">
+    <fieldset class="grid gap-5">
+      <div>
+        <label id="c-zona" class="zona"><i data-lucide="cloud-upload" class="h-9 w-9"></i>
+          <span><b>Arrastre un archivo aquí</b> o haga clic para seleccionarlo</span><small id="c-limite"></small>
+          <input id="c-archivo" type="file" class="sr-only" accept=".pdf,.doc,.docx,.xls,.xlsx"></label>
+        <div id="c-ficha" class="ficha" hidden></div>
+      </div>
+      <div class="grid gap-5 sm:grid-cols-2">
+        <label class="campo">Año<select name="Anio" required></select></label>
+        <label class="campo">Área<select name="AreaID" required></select></label>
+      </div>
+      <label class="campo">Título<input name="Titulo" required maxlength="200"></label>
+      <label class="campo">Descripción corta<textarea name="DescripcionCorta" required maxlength="500" rows="3"></textarea></label>
+      <div class="grid gap-5 sm:grid-cols-2">
+        <label class="campo">Palabras clave <span class="opcional">(opcional)</span><input name="PalabrasClave" maxlength="300" placeholder="Separadas por comas"></label>
+        <label class="campo">Fecha del documento <span class="opcional">(opcional)</span><input type="date" name="FechaDocumento"></label>
+      </div>
+      <button class="btn btn-principal btn-grande justify-self-end"><i data-lucide="upload" class="h-4 w-4"></i>Cargar documento</button>
+    </fieldset>
+    <p id="c-error" class="error-form mt-5" role="alert" hidden></p>
+    <div id="c-avance" class="mt-6" hidden>
+      <div class="mb-2 flex items-center justify-between gap-4 text-sm text-slate-600"><span data-texto role="status"></span><button type="button" class="btn" data-cancelar>Cancelar carga</button></div>
+      <progress max="1" value="0" aria-label="Progreso de la carga"></progress>
+    </div>
+  </form>
+</div>

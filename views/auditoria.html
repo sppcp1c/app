@@ -1,0 +1,9 @@
+<form id="au-filtros" class="tarjeta p-5"><div class="filtros siempre">
+  <label class="campo">Acción<select name="accion"><option value="">Todas</option></select></label>
+  <label class="campo">Usuario<input name="usuario" maxlength="40" autocomplete="off"></label>
+  <label class="campo">Desde<input type="date" name="desde"></label>
+  <label class="campo">Hasta<input type="date" name="hasta"></label>
+  <button type="button" class="btn self-end" data-limpiar><i data-lucide="filter-x" class="h-4 w-4"></i>Limpiar</button>
+</div></form>
+<section class="tarjeta mt-6 overflow-hidden"><div id="au-lista" class="overflow-x-auto"></div><div id="au-paginas" class="paginas"></div></section>
+<p class="mt-3 text-sm text-slate-500">Se consultan los últimos 20.000 registros. El historial completo está en la pestaña Auditoria de la planilla.</p>

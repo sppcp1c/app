@@ -1,0 +1,11 @@
+<form id="co-form" class="tarjeta mx-auto grid max-w-2xl gap-5 p-6 sm:p-8">
+  <label class="campo">Nombre del sistema<input name="NombreSistema" required maxlength="60"></label>
+  <label class="campo">Logo <span class="opcional">(opcional)</span><input name="LogoURL" maxlength="500" placeholder="assets/img/logo.svg"><small>Dirección https:// o archivo dentro de assets/img/. Se muestra antes de ingresar: es público.</small></label>
+  <div class="grid gap-5 sm:grid-cols-2">
+    <label class="campo">Color principal<input type="color" name="ColorPrincipal"></label>
+    <label class="campo">Color secundario<input type="color" name="ColorSecundario"></label>
+  </div>
+  <label class="campo">Tamaño máximo por archivo (MB)<input type="number" name="LimiteArchivoMB" min="1" required><small data-maximo></small></label>
+  <p class="error-form" role="alert" hidden></p>
+  <button class="btn btn-principal justify-self-end">Guardar configuración</button>
+</form>

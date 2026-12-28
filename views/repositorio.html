@@ -1,0 +1,20 @@
+<form id="r-filtros" class="tarjeta p-5" role="search">
+  <div class="flex flex-wrap gap-3">
+    <div class="con-icono grande min-w-60 flex-1"><i data-lucide="search" class="h-5 w-5"></i>
+      <input type="search" name="texto" maxlength="200" placeholder="Buscar por título, archivo, descripción, palabras clave o contenido" aria-label="Buscar documentos"></div>
+    <button class="btn btn-principal btn-grande">Buscar</button>
+    <button type="button" class="btn btn-grande lg:hidden" data-alternar aria-expanded="false"><i data-lucide="sliders-horizontal" class="h-4 w-4"></i>Filtros</button>
+  </div>
+  <div data-panel class="filtros">
+    <label class="campo">Año<select name="anio"><option value="">Todos</option></select></label>
+    <label class="campo">Área<select name="areaId"></select></label>
+    <label class="campo">Formato<select name="extension"></select></label>
+    <label class="campo">Usuario<select name="usuario"><option value="">Todos</option></select></label>
+    <label class="campo">Estado<select name="estado"><option value="Activo">Activos</option><option value="Archivado">Archivados</option><option value="Todos">Activos y archivados</option></select></label>
+    <label class="campo">Cargado desde<input type="date" name="desde"></label>
+    <label class="campo">Cargado hasta<input type="date" name="hasta"></label>
+    <button type="button" class="btn self-end" data-limpiar><i data-lucide="filter-x" class="h-4 w-4"></i>Limpiar<span data-activos class="contador" hidden></span></button>
+  </div>
+</form>
+<p id="r-info" class="aviso-linea" role="status" hidden></p>
+<section class="tarjeta mt-6 overflow-hidden"><div id="r-lista" class="overflow-x-auto"></div><div id="r-paginas" class="paginas"></div></section>
